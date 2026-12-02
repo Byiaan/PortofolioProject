@@ -1,0 +1,286 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Poppins;
+}
+
+body {
+  background-color: white;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+  background-color: white;
+  min-height: 75px;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 5%;
+  flex-wrap: wrap;
+}
+
+img {
+  width: 50px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.left div {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  padding: 3rem 5%;
+  background: linear-gradient(#d9f5fa, rgb(240, 252, 252));
+  gap: 2rem;
+}
+
+.hero-left {
+  width: 50%;
+}
+
+.hero-right {
+  width: 50%;
+  text-align: center;
+}
+
+.hero-img {
+  width: 250px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.hero-title {
+  margin-bottom: 0.2rem;
+}
+
+.hero-subtitle {
+  color: #9ca3af;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.hero-left p {
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.hero-button {
+  background-color: #069dbb;
+  color: #ffffff;
+  border: 1px solid transparent;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  font-family: inherit;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.hero-button:hover {
+  background-color: #f7f9f9;
+  color: #069dbb;
+  border: 1px solid #069dbb;
+}
+
+.hero-button:active {
+  transform: scale(0.97);
+}
+
+/* yang lebih besar */
+.btn-petik2 {
+  border-color: var(--admin-petik);
+  background: var(--admin-petik);
+}
+.btn-petik2 {
+  background-color: #069dbb;
+  color: #ffffff;
+  border: 1px solid transparent;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.btn-petik2:hover {
+  background-color: #f7f9f9;
+  color: #069dbb;
+  border: solid 0.1px #069dbb;
+  padding: 10px 20px;
+}
+
+.brand-title,
+.brand-subtitle,
+.nav-text,
+.sidebar-footer-text {
+  min-width: 0;
+  transition:
+    opacity 0.16s ease,
+    width 0.16s ease;
+}
+
+.brand-title,
+.brand-subtitle {
+  display: block;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.brand-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.brand-subtitle {
+  color: #9ca3af;
+  font-size: 0.78rem;
+}
+
+/* features/Benefit */
+.features {
+  padding: 5rem 5%;
+  text-align: center;
+}
+
+.section-header h2 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.section-header p {
+  color: #64748b;
+  margin-bottom: 2.5rem;
+}
+
+.badge {
+  background-color: rgba(6, 157, 187, 0.1);
+  color: #069dbb;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.feature-grid {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.feature-card {
+  background: linear-gradient(#d9f5fa, rgb(240, 252, 252));
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 2rem;
+  width: 30%;
+  text-align: left;
+  transition: all 0.3 ease;
+  cursor: pointer;
+}
+
+.bi-phone::before {
+  content: "\f4e7";
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #069dbb;
+}
+
+.bi-code-slash::before {
+  content: "\f2c6";
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #069dbb;
+}
+
+.bi-diagram-3::before {
+  content: "\f2ee";
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #069dbb;
+}
+
+.feature-sub {
+  display: block;
+  font-size: 0.85rem;
+  color: #069dbb;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.feature-card p {
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+/* bagian storytelling */
+.story {
+  display: flex;
+  align-items: center;
+  padding: 5rem 5%;
+  background-color: #ffffff;
+  gap: 4rem;
+}
+
+.story-left {
+  width: 40%;
+  text-align: center;
+}
+
+.story-img {
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.08));
+}
+
+.story-right {
+  width: 60%;
+}
+
+.story-badge {
+  display: inline-block;
+  background-color: rgba(6, 157, 187, 0.1);
+  color: #069dbb;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: 1rem;
+  letter-spacing: 0.5px;
+}
+
+.story-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #1f2937;
+  margin-bottom: 1.2rem;
+  line-height: 1.3;
+}
+
+.story-right p {
+  color: #4b5563;
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+}

@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="adminHMD professional admin dashboard template"
+    />
+    <title>Materi Roadmap</title>
+    <link rel="icon" type="image/svg+xml" href="/tugasKelompok1 FUll/assets/images/svg/petik-mark.svg" />
+
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css" />
+    <link
+      rel="stylesheet"
+      href="../assets/vendors/bootstrap-icons/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css" />
+    <link
+      rel="stylesheet"
+      href="../assets/vendors/bootstrap-icons/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Changa+One:ital@0;1&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/59682d6de8.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Changa+One:ital@0;1&display=swap"
+    rel="stylesheet"
+  />
+
+  <body>
+    <div class="admin-shell">
+      <div class="sidebar-backdrop" data-sidebar-close></div>
+
+      <aside
+        class="admin-sidebar"
+        id="adminSidebar"
+        aria-label="Main navigation"
+      >
+        <div class="sidebar-header">
+          <a
+            class="brand-mark"
+            href="dashboard.html"
+            aria-label="adminHMD dashboard"
+          >
+            <img src="../assets/images/svg/petik-mark.svg" alt="" style="width: 40px" />
+            <span class="brand-copy">
+              <span class="brand-title">Peulco</span>
+              <span class="brand-subtitle">PeTIK Ultimate Course</span>
+            </span>
+          </a>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a class="nav-link" href="dashboard.html" aria-current="page">
+            <span class="nav-icon"
+              ><i class="bi bi-speedometer2" aria-hidden="true"></i
+            ></span>
+            <span class="nav-text">Main Dashboard</span>
+          </a>
+          <a class="nav-link active" href="kurikulum.html" aria-current="page">
+            <span class="nav-icon"
+              ><i class="bi bi-book" aria-hidden="true"></i
+            ></span>
+            <span class="nav-text">Kurikulum</span>
+          </a>
+          <a class="nav-link" href="soalSoal.html">
+            <span class="nav-icon"
+              ><i class="bi bi-file-earmark-text" aria-hidden="true"></i
+            ></span>
+            <span class="nav-text">Soal Soal</span>
+          </a>
+          <a class="nav-link" href="notes.html" aria-current="page">
+            <span class="nav-icon"><i class="bi bi-journal"></i></span>
+            <span class="nav-text">Notes</span>
+          </a>
+        </nav>
+      </aside>
+
+      <div class="admin-main">
+        <nav class="navbar admin-navbar navbar-expand bg-petik">
+          <div class="container-fluid px-3 px-lg-4">
+            <button
+              class="sidebar-toggle"
+              type="button"
+              data-sidebar-toggle
+              aria-controls="adminSidebar"
+              aria-expanded="true"
+              aria-label="Toggle sidebar"
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+            <div class="navbar-actions ms-auto">
+              <div class="dropdown">
+                <button
+                  class="profile-button dropdown-toggle"
+                  type="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <img
+                    class="avatar-img avatar-sm"
+                    alt="Admin Hasan"
+                    id="FotoProfil"
+                  />
+                  <span
+                    class="profile-name d-none d-sm-inline"
+                    id="ProfilAkun"
+                  ></span>
+                </button>
+                <ul class="dropdown-menu dropdown-menu-end">
+                  <li>
+                    <a class="dropdown-item" href="login.html" onclick="logout()">Sign out</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </nav>
+
+
+
+        <!-- ===============================instruktur==================================== -->
+        <main class="dashboard-content" id="roadmapInstruktur">
+          <div class="m-5 mb-0">
+            <div class="row d-flex justify-content-between">
+              <div class="col-auto">
+                <h6 class="text-secondary">Kelas pemrogramman web</h6>
+                <h1 class="fw-bold">RoadMap <span data-judul>Materi</span></h1>
+                <h6 class="text-secondary">
+                  peta perjalanan untuk bisa menguasai materi dengan efektif
+                </h6>
+              </div>
+              <div class="col-auto">
+                <a class="fw-bold i-hover" href="kurikulum.html"
+                  >Kembali</a>
+              </div>
+            </div>
+
+            <hr class="mt-4" />
+            <div
+              class="row mt-4 d-flex justify-content-between align-items-center"
+            >
+              <div class="col-auto text-secondary">
+                <small>susun materi dan roadmap pelajaran yang anda ampu</small>
+              </div>
+              <div class="col-auto">
+                <button
+                  type="button"
+                  class="btn btn-petik2"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalTambahRoadmap"
+                >
+                  <i class="fa-solid fa-plus"></i> Tambah Materi
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-3 px-lg-4 py-4">
+            <div class="position-relative">
+              <div class="position-relative d-flex align-items-center">
+                <!-- Tombol Kiri -->
+                <button
+                  class="btn btn-link text-petik text-decoration-none fs-4 p-0 me-2"
+                  id="prevBtn"
+                >
+                  <i class="fa-solid fa-circle-chevron-left"></i>
+                </button>
+
+                <!-- Area Scroll Card -->
+                <div
+                  class="d-flex gap-3 overflow-x-auto w-100 py-3 carousel-track"
+                  id="carouselTrack"
+                >
+                  <!-- diisi oleh roadmap.js -->
+                </div>
+
+                <!-- Tombol Kanan -->
+                <button
+                  class="btn btn-link text-petik text-decoration-none fs-4 p-0 ms-2"
+                  id="nextBtn"
+                >
+                  <i class="fa-solid fa-circle-chevron-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </main>
+
+
+        <!-- ==========================siswa============================================ -->
+        <main class="dashboard-content" id="roadmapSiswa">
+          <div class="m-5 mb-0">
+            <div class="row d-flex justify-content-between">
+              <div class="col-auto">
+                <h6 class="text-secondary">Kelas pemrogramman web</h6>
+                <h1 class="fw-bold">RoadMap <span data-judul>Materi</span></h1>
+                <h6 class="text-secondary">
+                  peta perjalanan untuk bisa menguasai materi dengan efektif
+                </h6>
+              </div>
+              <div class="col-auto">
+                <a class="fw-bold i-hover" href="kurikulum.html"
+                  >Kembali</a>
+              </div>
+            </div>
+            <hr class="mt-4" />
+          </div>
+
+          <!-- Roadmap interaktif -->
+          <section
+            class="panel mb-0 m-5 mt-0"
+            aria-label="Tahapan roadmap belajar"
+            style="background: linear-gradient(#d9f5fa, rgb(240, 252, 252))"
+          >
+            <div class="d-flex justify-content-between align-items-center mb-5">
+              <div>
+                <h2 class="h5 fw-bold mb-1">Perjalanan belajarmu</h2>
+                <p class="small text-secondary mb-0">
+                  Pilih tahap untuk melihat detailnya
+                </p>
+              </div>
+              <div class="text-end">
+                <div class="fw-bold">
+                  <span id="progress-count">0</span> 
+                  <span class="text-secondary fw-normal"> / <span id="progress-total">5</span> tahap</span>
+                </div>
+                <div class="small-label" id="status-label">Belum Selesai</div>
+              </div>
+            </div>
+            
+            <!-- letak logo map -->
+            <div class="row d-flex justify-content-evenly align-items-center" id="iconRow"></div>
+
+            <div class="roadmap-scroll mt-5">
+              <div class="roadmap-track" id="roadmap-track" role="list"></div>
+            </div>
+            <div
+              class="d-flex align-items-center gap-2 text-secondary small mt-2"
+            >
+              <span style="color: #069dbb">●</span> Selesai<span
+                class="text-secondary ms-2"
+                >●</span
+              >
+              Belum Selesai
+            </div>
+          </section>
+
+          <div class="px-3 px-lg-4 py-4">
+            <div class="position-relative">
+              <div class="position-relative d-flex align-items-center">
+                <!-- Tombol Kiri -->
+                <button
+                  class="btn btn-link text-petik text-decoration-none fs-4 p-0 me-2"
+                  id="prevBtnSiswa"
+                >
+                  <i class="fa-solid fa-circle-chevron-left"></i>
+                </button>
+
+                <!-- Area Scroll Card -->
+                <div
+                  class="d-flex gap-3 overflow-x-auto w-100 py-3 carousel-track"
+                  id="carouselTrackSiswa"
+                >
+                  <!-- diisi oleh roadmap.js -->
+                </div>
+
+                <!-- Tombol Kanan -->
+                <button
+                  class="btn btn-link text-petik text-decoration-none fs-4 p-0 ms-2"
+                  id="nextBtnSiswa"
+                >
+                  <i class="fa-solid fa-circle-chevron-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </main>
+
+        <footer class="admin-footer"></footer>
+      </div>
+    </div>
+
+    <!-- Modal buat nambah roadmap materi -->
+<div class="modal fade" id="modalTambahRoadmap" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-soal-header">
+        <h5 class="fw-bold mb-0">Tambah Materi Roadmap</h5>
+      </div>
+      <div class="modal-soal-body">
+        <form id="formTambahRoadmap">
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Judul Materi</label>
+            <input type="text" class="form-control" id="judulRoadmap" placeholder="Masukkan judul materi" required />
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Deskripsi Singkat (tampil di kartu)</label>
+            <input type="text" class="form-control" id="deskripsiSingkatRoadmap" maxlength="120" placeholder="Kosongkan untuk otomatis dari isi materi" />
+          </div>
+
+          <div class="mb-4">
+            <label class="form-label fw-semibold">Isi Materi</label>
+            <textarea class="form-control" id="isiRoadmap" rows="6" placeholder="Tulis isi materi... (Enter = paragraf baru)" required></textarea>
+          </div>
+
+          <div class="d-flex gap-2 justify-content-end mt-3">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+            <button type="submit" class="btn btn-petik">Simpan</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", (event) => {
+        const track = document.getElementById("carouselTrack");
+        const prevBtn = document.getElementById("prevBtn");
+        const nextBtn = document.getElementById("nextBtn");
+
+        function getScrollAmount() {
+          const card = track.querySelector(".card-item");
+          const style = window.getComputedStyle(track);
+          const gap = parseInt(style.gap) || 16; // Mengambil ukuran gap-3 Bootstrap (16px)
+
+          // Mengembalikan total lebar 1 card beserta jarak gap-nya
+          return (card ? card.offsetWidth : 0) + gap;
+        }
+
+        // Tombol Kanan diklik: Bergeser maju 1 card
+        nextBtn.addEventListener("click", () => {
+          track.scrollBy({
+            left: getScrollAmount(),
+            behavior: "smooth",
+          });
+        });
+
+        // Tombol Kiri diklik: Bergeser mundur 1 card
+        prevBtn.addEventListener("click", () => {
+          track.scrollBy({
+            left: -getScrollAmount(),
+            behavior: "smooth",
+          });
+        });
+      });
+
+      document.addEventListener("DOMContentLoaded", (event) => {
+        const track = document.getElementById("carouselTrackSiswa");
+        const prevBtn = document.getElementById("prevBtnSiswa");
+        const nextBtn = document.getElementById("nextBtnSiswa");
+
+        function getScrollAmount() {
+          const card = track.querySelector(".card-item");
+          const style = window.getComputedStyle(track);
+          const gap = parseInt(style.gap) || 16; // Mengambil ukuran gap-3 Bootstrap (16px)
+
+          // Mengembalikan total lebar 1 card beserta jarak gap-nya
+          return (card ? card.offsetWidth : 0) + gap;
+        }
+
+        // Tombol Kanan diklik: Bergeser maju 1 card
+        nextBtn.addEventListener("click", () => {
+          track.scrollBy({
+            left: getScrollAmount(),
+            behavior: "smooth",
+          });
+        });
+
+        // Tombol Kiri diklik: Bergeser mundur 1 card
+        prevBtn.addEventListener("click", () => {
+          track.scrollBy({
+            left: -getScrollAmount(),
+            behavior: "smooth",
+          });
+        });
+      });
+    </script>
+    <script src="../assets/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/database.js"></script>
+    <script src="../assets/js/roadmap.js"></script>
+  </body>
+</html>

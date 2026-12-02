@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="adminHMD professional admin dashboard template" />
+  <title>Main Dashboard</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/svg/petik-mark.svg" />
+  <link rel="stylesheet" href="../assets/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="../assets/vendors/bootstrap-icons/bootstrap-icons.css" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Changa+One:ital@0;1&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+</head>
+<style>
+  /* Outer Circle Container */
+  .circular-progress {
+    position: relative;
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    /* conic-gradient menentukan progres (persentase warna) */
+    background: conic-gradient(#4caf50 0deg, #e0e0e0 0deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s ease;
+  }
+
+  /* Inner Circle (Membuat efek cincin / ring) */
+  .inner-circle {
+    position: absolute;
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Text Persentase */
+  .percentage-text {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+  }
+</style>
+
+<body>
+  <div class="admin-shell">
+    <div class="sidebar-backdrop" data-sidebar-close></div>
+    <aside class="admin-sidebar" id="adminSidebar" aria-label="Main navigation">
+      <div class="sidebar-header">
+        <a class="brand-mark" href="dashboard.html" aria-label="adminHMD dashboard">
+          <img src="../assets/images/svg/petik-mark.svg" alt="" style="width: 40px" />
+          <span class="brand-copy">
+            <span class="brand-title">Peulco</span>
+            <span class="brand-subtitle">PeTIK Ultimate Course</span>
+          </span>
+        </a>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="nav-link active" href="dashboard.html" aria-current="page">
+          <span class="nav-icon"><i class="bi bi-speedometer2" aria-hidden="true"></i></span>
+          <span class="nav-text">Main Dashboard</span>
+        </a>
+        <a class="nav-link" href="kurikulum.html" id="kurikulumSidebar">
+          <span class="nav-icon"><i class="bi bi-book" aria-hidden="true"></i></span>
+          <span class="nav-text">Kurikulum</span>
+        </a>
+        <a class="nav-link" href="soalSoal.html" id="soalSoalSidebar">
+          <span class="nav-icon"><i class="bi bi-file-earmark-text" aria-hidden="true"></i></span>
+          <span class="nav-text">Soal Soal</span>
+        </a>
+        <a class="nav-link" href="notes.html" aria-current="page">
+          <span class="nav-icon"><i class="bi bi-journal"></i></span>
+          <span class="nav-text">Notes</span>
+        </a>
+      </nav>
+      <div class="sidebar-footer">
+        <span class="status-dot"></span>
+        <span class="sidebar-footer-text">System running smoothly</span>
+      </div>
+    </aside>
+    <div class="admin-main">
+      <nav class="navbar admin-navbar navbar-expand bg-petik">
+        <div class="container-fluid px-3 px-lg-4">
+          <button class="sidebar-toggle" type="button" data-sidebar-toggle aria-controls="adminSidebar"
+            aria-expanded="true" aria-label="Toggle sidebar">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <div class="navbar-actions ms-auto">
+            <div class="dropdown">
+              <button class="profile-button dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                <img class="avatar-img avatar-sm" alt="Admin Hasan" id="FotoProfil" />
+                <span class="profile-name d-none d-sm-inline" id="ProfilAkun"></span>
+              </button>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li>
+                  <a class="dropdown-item" href="login.html" onclick="logout()">Sign out</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </nav>
+      <!-- INI MAIN KHUSUN INSTRUKTUR -->
+      <main class="dashboard-content" id="dashboardInstruktur">
+        <div class="m-5 mb-2">
+          <h6 class="text-secondary">Kelas pemrogramman web</h6>
+          <h1 class="fw-bold">Dashboard Instruktur</h1>
+          <p class="text-secondary">
+            halo instruktur, mengajar apa kita hari ini ?
+          </p>
+          <hr class="mt-5" />
+          <div class="row mt-4 d-flex justify-content-between align-items-center"></div>
+        </div>
+        <div class="container-fluid px-3 px-lg-4 py-4">
+          <section class="row g-3 mt-">
+            <div class="col-12 col-xl-7">
+              <div class="panel h-100">
+                <div class="panel-header">
+                  <div>
+                    <h2 class="h5 mb-1 section-title">
+                      <i class="bi bi-bar-chart-line" aria-hidden="true"></i>
+                      <span><strong>Peringkat Siswa</strong></span>
+                    </h2>
+                    <p class="text-muted mb-0">
+                      Peringkat siswa dari data terbaru.
+                    </p>
+                  </div>
+                </div>
+
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th>No</th>
+                      <th>Nama</th>
+                      <th>Kelas</th>
+                    </tr>
+                  </thead>
+                  <tbody id="dataPeringkat"></tbody>
+                </table>
+              </div>
+            </div>
+            <div class="col-12 col-xl-5">
+              <div class="panel-g">
+                <p class="text-secondary">RINGKASAN KELAS</p>
+                <div class="d-flex justify-content-between">
+                  <div>
+                    <h4>
+                      <strong>Progres Belajar yang terlihat</strong>
+                    </h4>
+                    <p class="text-secondary">
+                      Pantau ritme kelas, cari siswa yang perlu dukungan, dan
+                      lanjutkan dari aksi yang penting.
+                    </p>
+                  </div>
+                  <div>
+                    <div class="circular-progress" id="progressCircle">
+                      <div class="inner-circle">
+                        <span class="percentage-text" id="progressValue">0%</span>
+                      </div>
+                    </div>
+                    <br />
+                    <p class="text-secondary oswald" align="center">
+                      Rata-rata kelas
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section class="panel mt-3" style="border-radius: 15px">
+            <h6 class="text-secondary">Pemantauan Siswa</h6>
+            <h4 class="fw-bold mb-3">Progres per siswa</h4>
+            <div class="scroll" style="overflow-y: auto; max-height: 300px">
+              <table class="table mb-0">
+                <thead class="table-light" style="position: sticky; top: 0; z-index: 1">
+                  <tr>
+                    <th>No</th>
+                    <th>SISWA</th>
+                    <th>KELAS</th>
+                    <th>PROGRES</th>
+                  </tr>
+                </thead>
+                <tbody id="tabelInstruktur"></tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </main>
+      <!-- INI MAIN KHUSUS SISWA -->
+      <main class="dashboard-content" id="dashboardSiswa">
+        <div class="m-5 mb-2">
+          <h6 class="text-secondary">Kelas pemrogramman web</h6>
+          <h1 class="fw-bold">Dashboard Siswa</h1>
+          <p class="text-secondary">
+            Pantau progress belajar secara rinci disini.
+          </p>
+          <hr class="mt-5" />
+          <div class="row mt-4 d-flex justify-content-between align-items-center"></div>
+        </div>
+        <div class="container-fluid px-3 px-lg-4 py-4">
+          <section class="row g-3 mt-">
+            <div class="col-12 col-xl-12">
+              <div class="panel-g">
+                <h3>
+                  <strong id="namaDashboard"></strong>
+                </h3>
+                <div class="d-flex justify-content-between">
+                  <div>
+                    <p class="text-secondary">
+                      Tetap semangat, Terus belajar dan berkembang !
+                    </p>
+                  </div>
+                  <div>
+                    <div class="circular-progress" id="progressCircle1">
+                      <div class="inner-circle">
+                        <span class="percentage-text" id="progressValue1">0%</span>
+                      </div>
+                    </div>
+                    <p class="text-secondary oswald" align="center">
+                      progres kelas
+                    </p>
+                  </div>
+                </div>
+                <a class="link" href="kurikulum.html">Lanjutkan belajar <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </section>
+          <br />
+          <section class="row g-3 mt-">
+            <div class="col-12 col-xl-12">
+              <p class="text-secondary p-2"> Materi - materi yang sudah dipelajari !</p>
+              <div class="panel d-flex align-items-center gap-4">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th>No</th>
+                      <th>Materi</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tabelMateri"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+      <!-- INI MAIN KHUSUS ADMIN -->
+      <main class="dashboard-content" id="dashboardAdmin">
+        <div class="m-5 mb-2">
+          <h6 class="text-secondary">Kelas pemrogramman web</h6>
+          <h1 class="fw-bold">Manajeman Pengguna</h1>
+          <p class="text-secondary">
+            maintenance pengguna secara berkala dan bijak
+          </p>
+          <hr class="mt-5" />
+          <div class="row mt-4 d-flex justify-content-between align-items-center"></div>
+        </div>
+        <div class="container-fluid px-3 px-lg-4 py-4">
+          <section class="row g-3 mt-">
+            <div class="col-12 col-xl-12">
+              <div class="panel-g">
+                <h4>Pengguna dan akses, tertata.</h4>
+                <small class="text-secondary">Atur persetujuan Instructor, peran pengguna, dan status
+                  akun, Panel ini hanya menampilkan statistik umum</small>
+              </div>
+            </div>
+          </section>
+          <br />
+          <section class="row g-3 mt-">
+            <div class="col-12 col-xl-6">
+              <div class="panel d-flex align-items-center gap-4">
+                <i class="bi bi-person icon-p"></i>
+                <div>
+                  <h6 class="text-secondary">Total Pengguna</h6>
+                  <!-- total user -->
+                  <h4 class="fw-bold" id="totalUsers"></h4>
+                  <small class="text-secondary">Seluruh Peran</small>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-xl-6">
+              <div class="panel d-flex gap-4" style="align-items: center">
+                <i class="bi bi-mortarboard icon-p"></i>
+                <div>
+                  <h6 class="text-secondary">Kelas Aktif</h6>
+                  <!-- kelas aktif -->
+                  <h4 class="fw-bold" id="totalClassActive"></h4>
+                  <small class="text-secondary">Seluruh Kelas di PeTIK</small>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section class="panel mt-3" style="border-radius: 15px">
+            <h6 class="text-secondary">USER & SYSTEM MANAGEMENT</h6>
+            <h4 class="fw-bold mb-3">Daftar Pengguna</h4>
+            <div class="scroll" style="overflow-y: auto; max-height: 300px">
+              <table class="table mb-0">
+                <thead class="table-light" style="position: sticky; top: 0; z-index: 1">
+                  <tr>
+                    <th>No</th>
+                    <th>PENGGUNA</th>
+                    <th>PERAN</th>
+                    <th>KELAS</th>
+                    <th>STATUS</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody1"></tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </main>
+      <footer class="admin-footer"></footer>
+    </div>
+  </div>
+  <script src="../assets/js/dashboard.js"></script>
+  <script src="https://kit.fontawesome.com/59682d6de8.js" crossorigin="anonymous"></script>
+  <script src="../assets/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+
+</html>

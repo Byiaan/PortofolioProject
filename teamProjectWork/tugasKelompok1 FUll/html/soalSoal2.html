@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Peulco - Soal Soal">
+  <title>Soal Soal 2 - Peulco</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/svg/petik-mark.svg" />
+
+  <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../assets/vendors/bootstrap-icons/bootstrap-icons.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Changa+One:ital@0;1&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet"/>
+</head>
+
+<body>
+  <div class="admin-shell">
+    <div class="sidebar-backdrop" data-sidebar-close></div>
+
+    <aside class="admin-sidebar" id="adminSidebar" aria-label="Main navigation">
+      <div class="sidebar-header">
+        <a class="brand-mark" href="dashboard.html" aria-label="Peulco dashboard">
+          <img src="../assets/images/svg/petik-mark.svg" alt="" style="width: 40px;">
+          <span class="brand-copy">
+            <span class="brand-title">Peulco</span>
+            <span class="brand-subtitle">PeTIK Ultimate Course</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a class="nav-link" href="dashboard.html">
+          <span class="nav-icon"><i class="bi bi-speedometer2" aria-hidden="true"></i></span>
+          <span class="nav-text">Main Dashboard</span>
+        </a>
+        <a class="nav-link" href="kurikulum.html">
+          <span class="nav-icon"><i class="bi bi-book" aria-hidden="true"></i></span>
+          <span class="nav-text">Kurikulum</span>
+        </a>
+        <a class="nav-link active" href="soalSoal.html" aria-current="page">
+          <span class="nav-icon"><i class="bi bi-file-earmark-text" aria-hidden="true"></i></span>
+          <span class="nav-text">Soal Soal</span>
+        </a>
+        <a class="nav-link" href="notes.html" aria-current="page">
+          <span class="nav-icon"><i class="bi bi-journal"></i></span>
+          <span class="nav-text">Notes</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span class="status-dot"></span>
+        <span class="sidebar-footer-text">System running smoothly</span>
+      </div>
+    </aside>
+
+    <div class="admin-main">
+      <nav class="navbar admin-navbar navbar-expand bg-petik">
+        <div class="container-fluid px-3 px-lg-4">
+          <button class="sidebar-toggle" type="button" data-sidebar-toggle aria-controls="adminSidebar" aria-expanded="true" aria-label="Toggle sidebar">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <div class="navbar-actions ms-auto">
+            <div class="dropdown">
+              <button class="profile-button dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <img
+                    class="avatar-img avatar-sm"
+                    alt="Admin Hasan"
+                    id="FotoProfil"
+                  />
+                  <span class="profile-name d-none d-sm-inline" id="ProfilAkun"
+                    ></span
+                  >
+              </button>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li>
+                    <a class="dropdown-item" href="login.html" onclick="logout()">Sign out</a>
+                  </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+             <!-- KONTEN UTAMA -->
+      <main class="dashboard-content">
+        <form>
+          <!-- Header Section dengan spacing yang sama seperti kurikulum -->
+          <div class="m-5 mb-2">
+            <div class="row d-flex justify-content-between">
+              <div class="col-auto">
+                <h6 class="text-secondary">Kelas pemrogramman web</h6>
+                <h1 class="fw-bold">Web - Dasar</h1>
+              </div>
+              <div class="col-auto">
+                <a class="fw-bold i-hover" href="soalSoal.html"
+                  >Kembali</a>
+              </div>
+            </div>
+
+            <hr class="mt-4">
+            
+            <div class="row mt-4 d-flex justify-content-between align-items-center">
+              <div class="col-auto text-secondary">
+                <small>susun materi dan soal pembelajaran yang anda ampu</small>
+              </div>
+              <div class="col-auto">
+                <button type="button" class="btn btn-petik2" data-bs-toggle="modal" data-bs-target="#modalTambahSoal">
+                  <i class="fa-solid fa-plus"></i> Tambah Soal
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Grid Card Container dengan spacing yang sama -->
+          <div class="container-fluid px-3 px-lg-4 py-4">
+            
+            <!-- ===== GRID CARD SOAL (3 KOLOM) ===== -->
+            <div class="soal-grid">
+              <!-- Card 1 -->
+              <div class="soal-card-small">
+                <p class="soal-card-text">Nama soal</p>
+              </div>
+              
+              <!-- Card 2 -->
+              <div class="soal-card-small">
+                <p class="soal-card-text">Nama soal</p>
+              </div>
+              
+              <!-- Card 3 -->
+              <div class="soal-card-small">
+                <p class="soal-card-text">Nama soal</p>
+              </div>
+              
+              <!-- Card 4 -->
+              <div class="soal-card-small">
+                <p class="soal-card-text">Nama soal</p>
+              </div>
+              
+              <!-- Card 5 -->
+              <div class="soal-card-small">
+                <p class="soal-card-text">Nama soal</p>
+              </div>
+              
+              <!-- Card 6 -->
+              <div class="soal-card-small">
+                <p class="soal-card-text">Nama soal</p>
+              </div>
+              
+              <!-- Card 7 -->
+              <div class="soal-card-small">
+                <p class="soal-card-text">Nama soal</p>
+              </div>
+              
+              <!-- Card 8 -->
+              <div class="soal-card-small">
+                <p class="soal-card-text">Nama soal</p>
+              </div>
+              
+              <!-- Card 9 -->
+              <div class="soal-card-small">
+                <p class="soal-card-text">Nama soal</p>
+              </div>
+            </div>
+
+          </div>
+        </form>
+      </main>
+
+      <footer class="admin-footer"></footer>
+    </div>
+  </div>
+
+
+    <!-- Modal Tambah Soal - Dynamic Form seperti Figma -->
+<div class="modal fade" id="modalTambahSoal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-soal-header">
+        <h5 class="fw-bold mb-0">Input Nama soal</h5>
+      </div>
+      
+      <div class="modal-soal-body">
+        <!-- Tombol Tambah Soal Dynamic -->
+        <button type="button" class="btn-tambah-soal-dynamic" onclick="tambahSoalBaru()">
+          <i class="fa-solid fa-plus me-2"></i>Tambah Soal
+        </button>
+        
+        <!-- Container untuk soal-soal -->
+        <div id="soalContainer">
+          <!-- Soal 1 (Default) -->
+          <div class="soal-item" id="soal-1">
+            <div class="soal-item-header">
+              <h6 class="soal-item-title">input soalnya</h6>
+              <span class="text-danger" style="cursor: pointer; font-weight: 600;" onclick="hapusSoal(1)">
+                <i class="fa-solid fa-trash me-1"></i>Hapus
+              </span>
+            </div>
+            
+            <div class="soal-input-group">
+              <input type="text" placeholder="input soalnya" class="form-control">
+            </div>
+            
+            <div class="jawaban-grid">
+              <div class="jawaban-item">
+                <input type="radio" name="jawaban-soal-1" id="soal-1-a">
+                <label class="jawaban-label">A</label>
+                <input type="text" placeholder="input jawaban">
+              </div>
+              <div class="jawaban-item">
+                <input type="radio" name="jawaban-soal-1" id="soal-1-b">
+                <label class="jawaban-label">B</label>
+                <input type="text" placeholder="input jawaban">
+              </div>
+              <div class="jawaban-item">
+                <input type="radio" name="jawaban-soal-1" id="soal-1-c">
+                <label class="jawaban-label">C</label>
+                <input type="text" placeholder="input jawaban">
+              </div>
+              <div class="jawaban-item">
+                <input type="radio" name="jawaban-soal-1" id="soal-1-d">
+                <label class="jawaban-label">D</label>
+                <input type="text" placeholder="input jawaban">
+              </div>
+            </div>
+            
+            <div class="soal-input-group">
+              <input type="text" placeholder="jawaban yang benar" class="form-control">
+            </div>
+          </div>
+        </div>
+
+        <!-- Tombol dipindahkan ke dalam modal-soal-body agar sejajar dengan konten -->
+        <div class="d-flex gap-2 justify-content-end mt-3">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+          <button type="button" class="btn btn-petik" onclick="simpanSemuaSoal()">
+            <i class="fa-solid fa-save me-2"></i>submit
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="../assets/js/soalSoal.js"></script>
+
+  
+  <!-- Script untuk Dynamic Form -->
+  <script>
+    let soalCounter = 1;
+    
+    function tambahSoalBaru() {
+      soalCounter++;
+      const container = document.getElementById('soalContainer');
+      
+      const soalItem = document.createElement('div');
+      soalItem.className = 'soal-item';
+      soalItem.id = `soal-${soalCounter}`;
+      soalItem.innerHTML = `
+        <div class="soal-item-header">
+          <h6 class="soal-item-title">input soalnya</h6>
+          <span class="text-danger" style="cursor: pointer; font-weight: 600;" onclick="hapusSoal(${soalCounter})">
+            <i class="fa-solid fa-trash me-1"></i>Hapus
+          </span>
+        </div>
+        
+        <div class="soal-input-group">
+          <input type="text" placeholder="input soalnya" class="form-control">
+        </div>
+        
+        <div class="jawaban-grid">
+          <div class="jawaban-item">
+            <input type="radio" name="jawaban-soal-${soalCounter}" id="soal-${soalCounter}-a">
+            <label class="jawaban-label">A</label>
+            <input type="text" placeholder="input jawaban">
+          </div>
+          <div class="jawaban-item">
+            <input type="radio" name="jawaban-soal-${soalCounter}" id="soal-${soalCounter}-b">
+            <label class="jawaban-label">B</label>
+            <input type="text" placeholder="input jawaban">
+          </div>
+          <div class="jawaban-item">
+            <input type="radio" name="jawaban-soal-${soalCounter}" id="soal-${soalCounter}-c">
+            <label class="jawaban-label">C</label>
+            <input type="text" placeholder="input jawaban">
+          </div>
+          <div class="jawaban-item">
+            <input type="radio" name="jawaban-soal-${soalCounter}" id="soal-${soalCounter}-d">
+            <label class="jawaban-label">D</label>
+            <input type="text" placeholder="input jawaban">
+          </div>
+        </div>
+        
+        <div class="soal-input-group">
+          <input type="text" placeholder="jawaban yang benar" class="form-control">
+        </div>
+      `;
+      
+      container.appendChild(soalItem);
+    }
+    
+    function hapusSoal(id) {
+      const soalItem = document.getElementById(`soal-${id}`);
+      if (soalItem) {
+        soalItem.remove();
+      }
+    }
+    
+    function simpanSemuaSoal() {
+      // Di sini nanti logika untuk menyimpan semua soal ke localStorage
+      alert('Soal berhasil disimpan! (Fitur ini akan diimplementasikan dengan localStorage)');
+    }
+  </script>
+
+
+  <script src="https://kit.fontawesome.com/59682d6de8.js" crossorigin="anonymous"></script>
+  <script src="../assets/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+
+</body>
+</html>

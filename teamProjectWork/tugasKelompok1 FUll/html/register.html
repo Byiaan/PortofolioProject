@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="adminHMD authentication page">
+  <title>Register</title>
+
+  <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../assets/vendors/bootstrap-icons/bootstrap-icons.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Changa+One:ital@0;1&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+</head>
+<style>
+  .auth-card form small {
+    display: block;
+    min-height: 20px;
+    font-size: 12px;
+}
+</style>
+
+<body class="auth-body">
+
+  <main class="auth-page">
+    <div class="row d-flex justify-content-between align-items-center gap-10">
+
+      <div class="col-auto">
+        <div class="row d-flex align-items-center">
+          <div class="col-auto">
+            <a class="auth-brand" href="index.html"><img src="../assets/images/svg/petik-mark.svg" alt=""></a>
+          </div>
+          <div class="col-auto fw-bold">
+            <h1><span class="text-petik">Pe</span>ulco</h1>
+            <p><span class="text-petik">PeTIK </span>Ultimate Course</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-auto">
+        <section class="auth-card" style="border-radius: 18px;">
+
+          <form class="p-3" id="Register_Form">
+
+            <div class="mb-4">
+              <h1 class="mb-1">Register</h1>
+              <small class="text-muted mb-0">Buat akun untuk kursus mu sendiri disini.</small>
+            </div>
+
+            <!-- register username -->
+            <div class="mb-3">
+              <label class="form-label" for="Register_Username">Username</label>
+              <input class="form-control" id="Register_Username" type="text">
+              <small class="text-danger" id="usernameRegisterErr"></small>
+            </div>
+
+            <!-- register namaPengguna -->
+            <div class="mb-3">
+              <label class="form-label" for="Nama_Pengguna">Nama Pengguna</label>
+              <input class="form-control" id="Nama_Pengguna" type="text">
+              <small class="text-danger" id="namaPenggunaRegisterErr"></small>
+            </div>
+
+            <!-- register email -->
+            <div class="mb-3">
+              <label class="form-label" for="Register_Email">Email</label>
+              <input class="form-control" id="Register_Email" type="email">
+              <small class="text-danger" id="emailRegisterErr"></small>
+            </div>
+
+            <!-- register password -->
+            <div class="mb-3">
+              <label class="form-label" for="Register_Password">Password</label>
+              <input class="form-control" id="Register_Password" type="password">
+              <small class="text-danger" id="passwordRegisterErr"></small>
+            </div>
+  
+            <!-- select jurusan -->
+            <div class="mb-5">
+              <label for="Pilih_kelas" class="form-label">Pilih Kelas</label>
+              <select name="Pilih_Kelas" id="Pilih_Kelas" class="form-control">
+                <option value="" hidden>--- Pilih Jurusan ---</option>
+              </select>
+              <small class="text-danger" id="registerSelectErr"></small>
+            </div>
+            <button class="btn btn-petik2 w-100" type="submit"><i class="bi bi-person-plus" aria-hidden="true"></i>
+              Create Account</button>
+          </form>
+
+          <div class="auth-footer">Sudah punya akun kursus? <a href="login.html">Sign in</a></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="../assets/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/register.js"></script>
+  <script src="../assets/js/database.js"></script>
+</body>
+
+</html>
